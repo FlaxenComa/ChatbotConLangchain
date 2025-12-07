@@ -1,3 +1,4 @@
 venv/
 
 .env
+prueba_gemini_loco.py
