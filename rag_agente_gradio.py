@@ -60,8 +60,6 @@ def herramienta_calcular_bonus(args):
                     return f"{sueldo*0.15} euros"
         except:
             return f"Ha ocurrido un error {Exception}"
-
-
     except:
         return "Error en los datos numéricos."
 
@@ -90,7 +88,6 @@ def agente_orquestador(input_usuario):
     2. Si detectamos JSON, ejecutamos la herramienta en Python.
     3. Devolvemos el resultado.
     """
-    
     # A. PROMPT DE SISTEMA (Ingeniería de Prompt para simular un Agente)
     system_prompt = """Eres un Asistente de RRHH experto.
     Tienes acceso a dos herramientas ocultas.
